@@ -40,6 +40,7 @@
   - Create: Packagers PSI Compat v1.0.0
   - Create Toolbox Tooltip v1.0.3
   - CreateLazyTick v2.5.15
+  - Create Cobblestone v1.5.1
 - **Оружие, защита и порталы**
   - Timeless and Classics Zero (TaCZ) v1.1.8
   - SecurityCraft v1.10.2.1
