@@ -1,0 +1,15 @@
+{
+    "slot": "helmet",
+    "armor_tag": "lrarmor:joker_armed_helmet",
+    "overlay_texture": "jag_lr_armor:textures/misc/blank.png",
+    "has_vignette": false,
+    "block_vanila_projectile": true,
+    "camera_shake_multiplier": 1.25,
+    "speed_modify": -0.02,
+    "jump_modify": 0.0,
+    "ammo_immunity": 0.15,
+    "back_ammo_immunity": 0.05,
+    "knockback_resistance": 0.0,
+    "damage_reduction_cap": 0.1,
+    "plate_slot": false
+}

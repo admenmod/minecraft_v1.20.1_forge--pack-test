@@ -1,0 +1,27 @@
+#Seconds a knocked-down player has before true death.
+#Range: 1 ~ 3600
+bleedout_seconds = 300
+#Seconds a teammate must crouch nearby and look at a knocked-down player to revive them.
+#Range: 1 ~ 600
+revive_seconds = 3
+#Health given to the player after revive.
+#Range: 1.0 ~ 1024.0
+revive_health = 6.0
+#Effective health while knocked down. Amount over max health is stored as absorption.
+#Range: 1.0 ~ 1024.0
+downed_health = 120.0
+#Maximum range between reviver and knocked-down player.
+#Range: 0.5 ~ 16.0
+revive_range = 2.5
+#Ray distance used to check whether the reviver is looking at the knocked-down player.
+#Range: 0.5 ~ 32.0
+look_distance = 4.0
+#Movement speed multiplier while knocked down.
+#Range: 0.0 ~ 1.0
+downed_speed_multiplier = 0.25
+#Broadcast knockdown messages to all players.
+broadcast_knockdown_messages = true
+#Default delay in seconds for /reviveteam reset when no delay argument is provided.
+#Range: 0 ~ 3600
+reset_delay_seconds = 0
+

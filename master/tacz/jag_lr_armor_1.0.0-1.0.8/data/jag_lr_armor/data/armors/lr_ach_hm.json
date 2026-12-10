@@ -1,0 +1,15 @@
+{
+    "slot": "helmet",
+    "armor_tag": "lrarmor:armored_chemical_helmet",
+    "overlay_texture": "jag_lr_armor:textures/misc/ach_mask.png",
+    "has_vignette": true,
+    "block_vanila_projectile": false,
+    "camera_shake_multiplier": 1.25,
+    "speed_modify": 0.0,
+    "jump_modify": 0.0,
+    "ammo_immunity": 0.10,
+    "back_ammo_immunity": 0.1,
+    "knockback_resistance": 0.05,
+    "damage_reduction_cap": 0.3,
+    "plate_slot": false
+}

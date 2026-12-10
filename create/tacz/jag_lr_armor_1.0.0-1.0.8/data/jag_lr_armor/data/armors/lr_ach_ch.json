@@ -1,0 +1,13 @@
+{
+    "slot": "chestplate",
+    "armor_tag": "lrarmor:armored_chemical_chestplate",
+    "block_vanila_projectile": false,
+    "camera_shake_multiplier": 1.1,
+    "speed_modify": -0.01,
+    "jump_modify": 0.0,
+    "ammo_immunity": 0.15,
+    "back_ammo_immunity": 0.1,
+    "knockback_resistance": 0.05,
+    "damage_reduction_cap": 0.3,
+    "plate_slot": true
+}

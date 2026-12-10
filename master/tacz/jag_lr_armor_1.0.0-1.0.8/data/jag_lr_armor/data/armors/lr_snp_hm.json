@@ -1,0 +1,15 @@
+{
+    "slot": "helmet",
+    "armor_tag": "lrarmor:sniper_helmet",
+    "overlay_texture": "jag_lr_armor:textures/misc/snp_mask.png",
+    "has_vignette": true,
+    "block_vanila_projectile": false,
+    "camera_shake_multiplier": 1.25,
+    "speed_modify": 0.0,
+    "jump_modify": 0.0,
+    "ammo_immunity": 0.05,
+    "back_ammo_immunity": 0.0,
+    "knockback_resistance": 0.0,
+    "damage_reduction_cap": 0.1,
+    "plate_slot": false
+}

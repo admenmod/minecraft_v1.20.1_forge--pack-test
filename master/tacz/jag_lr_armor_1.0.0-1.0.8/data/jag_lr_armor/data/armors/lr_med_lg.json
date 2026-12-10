@@ -1,0 +1,13 @@
+{
+    "slot": "leggings",
+    "armor_tag": "lrarmor:medical_leggings",
+    "block_vanila_projectile": true,
+    "camera_shake_multiplier": 1.0,
+    "speed_modify": -0.025,
+    "jump_modify": 0.0,
+    "ammo_immunity": 0.15,
+    "back_ammo_immunity": 0.10,
+    "knockback_resistance": 0.05,
+    "damage_reduction_cap": 0.3,
+    "plate_slot": false
+}

@@ -1,0 +1,13 @@
+{
+    "slot": "chestplate",
+    "armor_tag": "lrarmor:sniper_chestplate",
+    "block_vanila_projectile": false,
+    "camera_shake_multiplier": 1.1,
+    "speed_modify": 0.0,
+    "jump_modify": 0.0,
+    "ammo_immunity": 0.1,
+    "back_ammo_immunity": 0.05,
+    "knockback_resistance": 0.0,
+    "damage_reduction_cap": 0.15,
+    "plate_slot": true
+}

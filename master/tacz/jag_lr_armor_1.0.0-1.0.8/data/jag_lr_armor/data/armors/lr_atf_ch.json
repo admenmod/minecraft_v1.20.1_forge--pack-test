@@ -1,0 +1,13 @@
+{
+    "slot": "chestplate",
+    "armor_tag": "lrarmor:atf_vest_chestplate",
+    "block_vanila_projectile": true,
+    "camera_shake_multiplier": 1.1,
+    "speed_modify": -0.03,
+    "jump_modify": 0.0,
+    "ammo_immunity": 0.1,
+    "back_ammo_immunity": 0.075,
+    "knockback_resistance": 0.0,
+    "damage_reduction_cap": 0.1,
+    "plate_slot": true
+}

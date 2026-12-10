@@ -1,0 +1,99 @@
+#Feathers drained per second while sprinting (fractional allowed).
+#Range: 0.0 ~ 100.0
+sprintFeathersPerSecond = 0.2
+#Minimum FEATHERS (icons) required to sprint. 1 icon = 2 points. Set 0 to disable the lockout.
+#Range: 0 ~ 20
+sprintMinIconsToAllow = 4
+#Feathers (icons) spent per jump. Fractions allowed. 1 icon = 2 points.
+#Range: 0.0 ~ 100.0
+jumpIconsCost = 0.15
+#Feathers (icons) drained per second while SWIMMING (the fast, sprint-style swim). Fractions allowed. 1 icon = 2 points.
+#Range: 0.0 ~ 100.0
+swimIconsPerSecond = 0.25
+#Minimum feathers (icons) required to swim (fast). 1 icon = 2 points. Set 0 to disable lockout. 
+#Range: 0 ~ 20
+swimMinIconsToAllow = 4
+#Flat icons spent whenever a shield blocks a hit (1 icon = 2 points).
+#Range: 0.0 ~ 10.0
+shieldFlatIcons = 0.5
+#Extra icons per damage point blocked by the shield (1 icon = 2 points).
+#Range: 0.0 ~ 10.0
+shieldIconsPerDamage = 0.2
+#Ticks the shield is disabled if stamina can't be spent or drops to 0 after a block.
+#Range: 0 ~ 600
+shieldGuardBreakCooldownTicks = 40
+#Feathers (icons) drained per second of continuous mining (applies whether you're chipping away slowly or insta-mining a tunnel). 1 icon = 2 points. Tune this against your max feathers: (maxIcons / desired seconds of continuous mining before empty) = icons/sec. Default targets ~2 minutes of straight mining to empty a 10-icon bar.
+#Range: 0.0 ~ 100.0
+miningIconsPerSecond = 0.0833
+#Extra Mining Fatigue ticks if stamina spend is denied mid-mining (armor weight). 0 to disable.
+#Range: 0 ~ 200
+miningDenyFatigueTicks = 40
+#Extra feathers (icons) charged once when a mining session STARTS (swinging the pick up). Fractions OK. 1 icon = 2 points.
+#Range: 0.0 ~ 100.0
+miningStartIconsCost = 0.1
+#Feathers (icons) drained per second while ROWING a boat. Fractions allowed. 1 icon = 2 points.
+#Range: 0.0 ~ 100.0
+boatIconsPerSecond = 0.2
+#Minimum feathers (icons) required to RESUME rowing after being stopped. 1 icon = 2 points.
+#Range: 0 ~ 20
+boatMinIconsToAllow = 4
+#Minimum feathers (icons) required to place blocks. Set 0 to disable the lock.
+#Range: 0 ~ 20
+placeLockMinIconsToAllow = 1
+#Feathers (icons) drained per second while climbing UP ladders/vines/scaffolding. 1 icon = 2 points.
+#Range: 0.0 ~ 100.0
+climbIconsPerSecond = 0.5
+#Minimum feathers (icons) required to climb at full speed again after being throttled. 1 icon = 2 points.
+#Range: 0 ~ 20
+climbMinIconsToAllow = 4
+#Fraction of normal climb speed allowed while recovering from a stamina lockout (0.0 = frozen, 1.0 = full speed, no penalty).
+#Range: 0.0 ~ 1.0
+climbLockedSpeedFactor = 0.35
+#Feathers (icons) drained per second of continuous elytra gliding. 1 icon = 2 points. Tune against your max feathers like mining: (maxIcons / desired seconds of flight before empty) = icons/sec. Default targets ~2 minutes of continuous gliding.
+#Range: 0.0 ~ 100.0
+elytraIconsPerSecond = 0.0833
+#Minimum feathers (icons) required to redeploy the elytra after running out mid-flight. 1 icon = 2 points.
+#Range: 0 ~ 20
+elytraMinIconsToAllow = 1
+#Extra feathers (icons) spent each time a firework rocket is used to boost while gliding, ON TOP of the normal continuous glide drain. Punishes rocket-spam flying specifically. Set 0 to disable.
+#Range: 0.0 ~ 10.0
+elytraBoostIconsCost = 0.5
+#Icons drained per landed hit at ~1.6 attack speed (sword baseline). Slower weapons cost more, faster weapons cost less.
+#Range: 0.0 ~ 5.0
+swingIconsAtRef = 0.4
+#Flat icons drained per landed hit when bare-fisted or holding a non-weapon item (no attack-speed scaling, unlike swingIconsAtRef). Intentionally very small.
+#Range: 0.0 ~ 5.0
+punchIconsCost = 0.05
+#Duration (ticks) of the Weakness III + Mining Fatigue I pulse applied when a hit drains stamina to 0. Set 0 to disable.
+#Range: 0 ~ 600
+swingWeaknessTicks = 100
+#If true, landing a hit on an entity drains stamina using the attack-speed-scaled formula. Set false to disable melee stamina cost entirely.
+swingChargeOnHit = true
+#Slowness I duration (ticks) when out of stamina or a spend is denied (armor). 0 disables.
+#Range: 0 ~ 1200
+exhaustSlownessTicks = 100
+#Feathers (icons) drained per second while drawing a Bow. 1 icon = 2 points.
+#Range: 0.0 ~ 100.0
+bowIconsPerSecond = 0.5
+#Feathers (icons) drained per second while charging a Crossbow.
+#Range: 0.0 ~ 100.0
+crossbowIconsPerSecond = 0.6
+#Feathers (icons) drained per second while charging a Trident (hold to throw/Riptide).
+#Range: 0.0 ~ 100.0
+tridentIconsPerSecond = 0.5
+#Extra items treated as Bows while charging (IDs like 'modid:item').
+bowLikeItems = []
+#Extra items treated as Crossbows while charging.
+crossbowLikeItems = []
+#Extra items treated as Tridents while charging.
+tridentLikeItems = []
+#Ticks with NO stamina spending before a rest burst triggers.
+#Range: 20 ~ 1200
+restIdleTicks = 100
+#Icons instantly restored by a rest burst (1 icon = 2 points).
+#Range: 0.0 ~ 40.0
+restIcons = 1.25
+#Hunger drained when a rest burst triggers (shanks; 1.0 = one drumstick = 2 food).
+#Range: 0.0 ~ 10.0
+restHungerShanks = 0.25
+
